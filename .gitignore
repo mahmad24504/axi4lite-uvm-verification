@@ -1,0 +1,12 @@
+work/
+*.wlf
+*.vcd
+*.log
+transcript
+modelsim.ini
+*.vstf
+*.qdb
+*.qpg
+*.qtl
+_vmake
+_opt__lock
